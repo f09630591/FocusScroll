@@ -40,3 +40,9 @@ The program automatically targets the opposite monitor.
 
 Current version: **v2.1**
 
+## License
+
+This project is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+
+Noncommercial use, modification, and redistribution are permitted, provided that the required copyright notice and license terms are retained.
+Commercial use is prohibited.
