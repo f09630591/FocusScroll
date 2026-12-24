@@ -34,7 +34,7 @@ The program automatically targets the opposite monitor.
 ## Project Files
 
 - `DualMonitorScroll_v2.1_stable.ahk` — AutoHotkey v2 source code.
-- `DualMonitorScroll.exe` — Compiled Windows executable.
+- `DualMonitorScroll_v2.1_stable.exe` — Compiled Windows executable.
 
 ## Version
 

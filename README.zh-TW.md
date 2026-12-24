@@ -19,7 +19,7 @@
 
 ## 使用方式
 
-1. 前往 GitHub 的 Releases 頁面下載 `DualMonitorScroll.exe`。
+1. 前往 GitHub 的 Releases 頁面下載 `DualMonitorScroll_v2.1_stable.exe`。
 2. 執行程式。
 3. 將滑鼠移至任一螢幕。
 4. 使用以下快捷鍵：
