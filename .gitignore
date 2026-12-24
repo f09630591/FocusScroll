@@ -1,0 +1,20 @@
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# Temporary and debug files
+*.log
+*.tmp
+*.bak
+
+# Personal and sensitive files
+.env
+.env.*
+secrets/
+private/
+
+# Local backups
+*backup*
+*個人*
