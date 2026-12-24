@@ -1,8 +1,8 @@
-# DualMonitorScroll
+# FocusScroll
 
 **繁體中文** | [English](README.md)
 
-一款使用 AutoHotkey v2 開發的 Windows 雙螢幕背景滾動工具。
+一款輕量級 Windows 工具，可在不切換操作焦點的情況下，控制另一台螢幕的內容捲動。
 
 ## 功能特色
 

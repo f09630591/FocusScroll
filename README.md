@@ -1,8 +1,8 @@
-# DualMonitorScroll
+# FocusScroll
 
 [繁體中文](README.zh-TW.md) | **English**
 
-A dual-monitor background scrolling utility for Windows, built with AutoHotkey v2.
+A lightweight Windows utility for scrolling another monitor without switching focus.
 
 ## Features
 
