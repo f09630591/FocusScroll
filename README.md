@@ -19,7 +19,7 @@ A dual-monitor background scrolling utility for Windows, built with AutoHotkey v
 
 ## Usage
 
-1. Download `DualMonitorScroll.exe` from the Releases page.
+1. Download `DualMonitorScroll_v2.1_stable.exe` from the Releases page.
 2. Run the executable.
 3. Move your mouse to either monitor.
 4. Use the following shortcuts:

@@ -34,7 +34,7 @@
 ## 專案檔案
 
 - `DualMonitorScroll_v2.1_stable.ahk`：AutoHotkey v2 原始程式碼。
-- `DualMonitorScroll.exe`：編譯後的 Windows 執行檔。
+- `DualMonitorScroll_v2.1_stable.exe`：編譯後的 Windows 執行檔。
 
 ## 版本資訊
 
